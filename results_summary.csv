@@ -1,0 +1,7 @@
+example,implementation,elements,nodes,max_nodal_pressure_Pa,min_nodal_uy_m,displacement_vector_l2_norm_m,pressure_vector_l2_norm_Pa,max_free_dof_residual
+Educational poromechanics,NumPy,1,4,0.17426,-9.5564e-6,1.36501e-5,0.184217,3.197442310920451e-14
+Educational poromechanics,FEniCSx,1,4,0.17426,-9.5564e-6,1.36501e-5,0.184217,1.0033640585049852e-13
+Educational poromechanics,FEniCSx + Gmsh,4,9,0.3984678,-1.726765e-5,3.25140e-5,0.508978,2.877698079828406e-13
+Oedometer-inspired,NumPy,4,9,0.049826,-4.9968e-7,7.69484e-7,0.0626837,4.6629367034256575e-15
+Oedometer-inspired,FEniCSx,4,9,0.049826,-4.9968e-7,7.69484e-7,0.0626837,7.105427357601002e-15
+Oedometer-inspired,FEniCSx + Gmsh,81,100,0.046862,-4.9952e-7,2.39126e-6,0.241019,3.5083047578154947e-14
